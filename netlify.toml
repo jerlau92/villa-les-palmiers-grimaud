@@ -1,0 +1,19 @@
+[build]
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist/client"
+[dev]
+  command = "npm run dev"
+  targetPort = 3000
+  port = 8888
+
+[[redirects]]
+  from = "http://villalespalmiers-grimaud.com/*"
+  to = "https://villalespalmiers-grimaud.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.villalespalmiers-grimaud.com/*"
+  to = "https://villalespalmiers-grimaud.com/:splat"
+  status = 301
+  force = true
