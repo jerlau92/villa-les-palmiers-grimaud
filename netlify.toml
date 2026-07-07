@@ -13,6 +13,12 @@
   force = true
 
 [[redirects]]
+  from = "http://www.villalespalmiers-grimaud.com/*"
+  to = "https://villalespalmiers-grimaud.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "https://www.villalespalmiers-grimaud.com/*"
   to = "https://villalespalmiers-grimaud.com/:splat"
   status = 301
