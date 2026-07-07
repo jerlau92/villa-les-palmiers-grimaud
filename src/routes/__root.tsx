@@ -3,8 +3,9 @@ import '../styles.css'
 
 const siteUrl = 'https://villalespalmiers-grimaud.com/'
 const seoImage = `${siteUrl}villa-les-palmiers-og.jpg`
+const heroImage = `${siteUrl}villa-les-palmiers-piscine.webp`
 const description =
-  'Villa contemporaine de luxe avec piscine chauffée à Grimaud, au cœur du Golfe de Saint-Tropez. Séjour privé dans un domaine sécurisé.'
+  'Villa contemporaine de luxe avec piscine chauffée à Grimaud, au cœur du Golfe de Saint-Tropez. Séjour privé dans un domaine sécurisé près de Port Grimaud.'
 
 export const Route = createRootRoute({
   head: () => ({
@@ -31,6 +32,7 @@ export const Route = createRootRoute({
     links: [
       { rel: 'canonical', href: siteUrl },
       { rel: 'icon', href: '/favicon.ico' },
+      { rel: 'preload', as: 'image', href: heroImage, type: 'image/webp', fetchPriority: 'high' },
       { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
       {
         rel: 'preconnect',

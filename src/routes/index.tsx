@@ -5,8 +5,9 @@ import { useEffect, useRef, useState } from 'react'
 
 type Lang = 'fr' | 'en'
 
-const heroImage = '/villa-les-palmiers-piscine.png'
+const heroImage = '/villa-les-palmiers-piscine.webp'
 const hostImage = '/villa-gallery/accueil-hotes-piscine.png'
+const fiveStarLogo = '/classement-meuble-tourisme-5-etoiles.png'
 const airbnbUrl = 'https://www.airbnb.fr/h/lavilladespalmiers'
 const contactEmail = 'Laurent.jerome@gmail.com'
 const villaCoordinates: [number, number] = [43.276913, 6.547202]
@@ -122,7 +123,7 @@ const content = {
         body: [
           'Bienvenue à la Villa Les Palmiers, une élégante villa contemporaine nichée au cœur du prestigieux Golfe de Saint-Tropez.',
           'Située à Grimaud, dans un domaine privé et sécurisé, la propriété bénéficie d’un environnement exceptionnel, entre les vignobles, les pins parasols et le village médiéval de Grimaud, à seulement quelques minutes des plages, de Port Grimaud et de Saint-Tropez.',
-          'Ouverte sur un magnifique jardin paysager agrémenté d’une quinzaine de palmiers et d’essences méditerranéennes, elle conjugue architecture contemporaine, élégance et douceur de vivre provençale.',
+          'Ouverte sur un magnifique jardin paysager agrémenté d’une vingtaine de palmiers, d’oliviers, d’un grenadier et de pins parasols en bordure, elle conjugue architecture contemporaine, élégance et douceur de vivre provençale.',
           'Pensée comme une maison de vacances familiale, la villa accueille famille et amis dans une atmosphère chaleureuse, lumineuse et raffinée. Les larges baies vitrées ouvrent généreusement les espaces de vie sur le jardin et la piscine, créant une parfaite continuité entre intérieur et extérieur.',
         ],
       },
@@ -198,6 +199,8 @@ const content = {
     ],
     servicesTitle: 'Services Premium',
     servicesIntro: 'La Villa Les Palmiers réunit les équipements attendus d’une location villa Grimaud haut de gamme : confort, calme, services suivis et accès rapide aux adresses du Golfe de Saint-Tropez.',
+    classificationTitle: 'Meublé de Tourisme 5 étoiles',
+    classificationBody: 'La Villa Les Palmiers est officiellement classée Meublé de Tourisme 5 étoiles par la Ville de Grimaud, une distinction récompensant son haut niveau de confort, d’équipements et de prestations pour vous offrir un séjour d’exception.',
     aerialTitle: 'Le Domaine des Vignes de Grimaud',
     aerialIntro: 'Entourée des vignobles de Grimaud, la Villa Les Palmiers profite d’un emplacement calme au sein du Domaine des Vignes de Grimaud, un petit domaine privé de seulement huit villas. Vue du ciel, la propriété se niche dans un cadre verdoyant où les rangs de vignes, les palmiers et la nature provençale composent un décor paisible et dépaysant, et d’où l’on distingue Port Grimaud à l’entrée du golfe. À quelques minutes des plages et de Saint-Tropez, la villa est l’endroit idéal pour se ressourcer au cœur d’un vrai terroir provençal, dans un esprit de tranquillité et de convivialité.',
     locationTitle: 'Une villa à Grimaud près de Saint-Tropez',
@@ -228,6 +231,8 @@ const content = {
       'chauffage de la piscine disponible en option',
       'borne de recharge pour véhicule électrique disponible en option',
       'location d’un scooter Honda PCX 125 (casques et gants fournis, assurance personnelle requise)',
+      'jardin paysager avec une vingtaine de palmiers, des oliviers, un grenadier et des pins parasols en bordure',
+      'recommandations locales pour plages, restaurants, vignobles et activités nautiques',
     ],
     contactTitle: 'Contact et réservation',
     contactIntro: 'Pour réserver, utilisez le lien Airbnb ou contactez directement Jérôme ou Gérard.',
@@ -270,7 +275,7 @@ const content = {
         body: [
           'Welcome to Villa Les Palmiers, an elegant contemporary villa nestled in the heart of the prestigious Gulf of Saint-Tropez.',
           'Located in Grimaud, within a private and secure estate, the property enjoys an exceptional setting among vineyards, umbrella pines and the medieval village of Grimaud, just a few minutes from the beaches, Port Grimaud and Saint-Tropez.',
-          'Opening onto a beautifully landscaped garden with around fifteen palm trees and Mediterranean planting, it combines contemporary architecture, elegance and the gentle Provençal way of life.',
+          'Opening onto a beautifully landscaped garden with around twenty palm trees, olive trees, a pomegranate tree and umbrella pines along the edge, it combines contemporary architecture, elegance and the gentle Provençal way of life.',
           'Designed as a family holiday home, the villa welcomes family and friends in a warm, bright and refined atmosphere. Large picture windows open the living spaces generously onto the garden and pool, creating a perfect flow between indoors and outdoors.',
         ],
       },
@@ -346,8 +351,10 @@ const content = {
     ],
     servicesTitle: 'Premium Services',
     servicesIntro: 'Villa Les Palmiers combines the essentials of a high-end Grimaud villa rental: comfort, privacy, attentive services and quick access to the Gulf of Saint-Tropez.',
-    aerialTitle: 'The estate from above',
-    aerialIntro: 'The aerial photograph of the estate and the drone view of the house show the villa in its private, landscaped and secure setting.',
+    classificationTitle: '5-star furnished tourism classification',
+    classificationBody: 'Villa Les Palmiers is officially classified as a 5-star Meublé de Tourisme by the Town of Grimaud, recognising its high level of comfort, equipment and services for an exceptional stay.',
+    aerialTitle: 'Domaine des Vignes de Grimaud',
+    aerialIntro: 'Surrounded by Grimaud vineyards, Villa Les Palmiers enjoys a peaceful setting within Domaine des Vignes de Grimaud, a small private and secure estate of only eight villas. From above, the property sits in a green Mediterranean landscape of vines, palms and Provençal nature, with Port Grimaud visible near the entrance to the gulf. Minutes from the beaches and Saint-Tropez, the villa is an ideal base for a quiet stay close to the region’s most sought-after addresses.',
     locationTitle: 'A villa in Grimaud near Saint-Tropez',
     locationIntro: 'From Domaine des Vignes de Grimaud, the villa offers easy access to Port Grimaud, Saint-Tropez, Sainte-Maxime, Ramatuelle and Pampelonne beaches. It is a quiet base for discovering the Gulf of Saint-Tropez, Provençal villages, vineyards, restaurants and water activities.',
     locationItems: [
@@ -376,6 +383,8 @@ const content = {
       'pool heating available as an option',
       'electric vehicle charging station available as an option',
       'Honda PCX 125 scooter rental (helmets and gloves provided, personal insurance required)',
+      'landscaped garden with around twenty palm trees, olive trees, a pomegranate tree and umbrella pines along the edge',
+      'local recommendations for beaches, restaurants, vineyards and water activities',
     ],
     contactTitle: 'Contact and booking',
     contactIntro: 'To book, use the Airbnb listing or contact Jérôme or Gérard directly.',
@@ -447,15 +456,17 @@ function PhotoCard({
   alt,
   className = '',
   imgClassName = 'object-contain',
+  loading = 'lazy',
 }: {
   src: string
   alt: string
   className?: string
   imgClassName?: string
+  loading?: 'eager' | 'lazy'
 }) {
   return (
     <figure className={`img-zoom bg-travertin ${className}`}>
-      <img src={src} alt={alt} className={`h-full w-full ${imgClassName}`} loading="lazy" />
+      <img src={src} alt={alt} className={`h-full w-full ${imgClassName}`} loading={loading} decoding="async" />
     </figure>
   )
 }
@@ -472,6 +483,69 @@ function BulletList({ items }: { items: string[] }) {
         </li>
       ))}
     </ul>
+  )
+}
+
+function InternalLinks({ lang }: { lang: Lang }) {
+  const links = lang === 'fr'
+    ? [
+        ['villa', 'présentation de la villa'],
+        ['galerie', 'galerie photos'],
+        ['services', 'services premium'],
+        ['domaine', 'domaine privé'],
+        ['localisation', 'Golfe de Saint-Tropez'],
+        ['contact', 'contact et réservation'],
+      ]
+    : [
+        ['villa', 'villa presentation'],
+        ['galerie', 'photo gallery'],
+        ['services', 'premium services'],
+        ['domaine', 'private estate'],
+        ['localisation', 'Gulf of Saint-Tropez'],
+        ['contact', 'contact and booking'],
+      ]
+
+  return (
+    <nav className="flex flex-wrap gap-3" aria-label={lang === 'fr' ? 'Liens internes' : 'Internal links'}>
+      {links.map(([href, label]) => (
+        <a
+          key={href}
+          href={`#${href}`}
+          className="border border-bronze/35 px-4 py-2 font-body text-[10px] tracking-[0.16em] uppercase text-charbon/70 transition-colors duration-300 hover:border-bronze hover:text-charbon focus:outline-none focus:ring-2 focus:ring-bronze/45"
+        >
+          {label}
+        </a>
+      ))}
+    </nav>
+  )
+}
+
+function ClassificationSection({ lang }: { lang: Lang }) {
+  const t = content[lang]
+
+  return (
+    <section id="classement" className="py-18 lg:py-24 bg-ivory border-y border-bronze/20">
+      <div className="max-w-[980px] mx-auto px-7 lg:px-16">
+        <div className="reveal grid gap-7 sm:grid-cols-[88px_1fr] sm:items-center">
+          <img
+            src={fiveStarLogo}
+            alt={lang === 'fr' ? 'Logo du classement Meublé de Tourisme 5 étoiles de la Villa Les Palmiers' : 'Villa Les Palmiers 5-star furnished tourism classification logo'}
+            className="h-20 w-20 object-contain"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <SectionLabel>{t.classificationTitle as string}</SectionLabel>
+            <h2 className="font-display text-[34px] font-light leading-tight text-charbon sm:text-[42px]">
+              {t.classificationTitle as string}
+            </h2>
+            <p className="mt-4 font-body font-light leading-[1.9] text-[15px] text-taupe">
+              {t.classificationBody as string}
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
   )
 }
 
@@ -730,9 +804,9 @@ function PlanSection({ lang }: { lang: Lang }) {
               <p className="font-body text-[10px] tracking-[0.24em] uppercase text-bronze mb-3">
                 {lang === 'fr' ? 'Plan' : 'Floor plan'}
               </p>
-              <h3 className="font-display font-light text-charbon leading-tight" style={{ fontSize: 'clamp(28px, 3.2vw, 46px)' }}>
+              <h2 className="font-display font-light text-charbon leading-tight" style={{ fontSize: 'clamp(28px, 3.2vw, 46px)' }}>
                 {lang === 'fr' ? 'Plans de la propriété' : 'Property plans'}
-              </h3>
+              </h2>
             </div>
           </div>
           <div className="grid gap-7">
@@ -787,6 +861,7 @@ function ServicesSection({ lang }: { lang: Lang }) {
             {t.servicesIntro as string}
           </p>
           <BulletList items={t.servicesItems as string[]} />
+          <InternalLinks lang={lang} />
         </div>
       </div>
     </section>
@@ -808,6 +883,7 @@ function LocationSection({ lang }: { lang: Lang }) {
             {t.locationIntro as string}
           </p>
           <BulletList items={t.locationItems as string[]} />
+          <InternalLinks lang={lang} />
           <div className="flex flex-wrap gap-3 pt-2">
             {['villa de luxe Grimaud', 'location villa Golfe de Saint-Tropez', 'villa avec piscine chauffée Grimaud', 'villa vacances Port Grimaud'].map(term => (
               <a
@@ -867,6 +943,8 @@ function StructuredData() {
       image: `${siteUrl}villa-les-palmiers-og.jpg`,
       description:
         'Villa contemporaine de location saisonnière haut de gamme avec piscine chauffée à Grimaud, dans le Golfe de Saint-Tropez.',
+      slogan: 'Villa contemporaine 5 étoiles avec piscine chauffée à Grimaud',
+      priceRange: 'Sur demande',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Domaine des Vignes de Grimaud, 244 Route du Plan de la Tour',
@@ -874,6 +952,7 @@ function StructuredData() {
         addressLocality: 'Grimaud',
         addressCountry: 'FR',
       },
+      areaServed: ['Grimaud', 'Port Grimaud', 'Saint-Tropez', 'Golfe de Saint-Tropez', 'Var'],
       geo: {
         '@type': 'GeoCoordinates',
         latitude: villaCoordinates[0],
@@ -890,7 +969,25 @@ function StructuredData() {
         'Fibre très haut débit',
         'Climatisation',
         'Borne de recharge véhicule électrique',
+        'Plain-pied',
+        'Scooter 125 cc en option',
       ].map(name => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'LocalBusiness',
+      '@id': `${siteUrl}#local-business`,
+      name: 'Villa Les Palmiers',
+      url: siteUrl,
+      image: `${siteUrl}villa-les-palmiers-og.jpg`,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Domaine des Vignes de Grimaud, 244 Route du Plan de la Tour',
+        postalCode: '83310',
+        addressLocality: 'Grimaud',
+        addressRegion: "Provence-Alpes-Côte d'Azur",
+        addressCountry: 'FR',
+      },
     },
     {
       '@context': 'https://schema.org',
@@ -908,6 +1005,8 @@ function StructuredData() {
         addressCountry: 'FR',
       },
       numberOfBedrooms: 3,
+      numberOfBathroomsTotal: 3,
+      accommodationCategory: 'Villa contemporaine de location saisonnière haut de gamme',
       occupancy: {
         '@type': 'QuantitativeValue',
         value: 6,
@@ -915,9 +1014,23 @@ function StructuredData() {
       },
       floorSize: {
         '@type': 'QuantitativeValue',
-        value: 185,
+        value: 190,
         unitCode: 'MTK',
       },
+      amenityFeature: [
+        'Piscine chauffée',
+        'Terrain de pétanque',
+        'Table de ping-pong',
+        'Fibre très haut débit',
+        'Climatisation',
+        'Borne de recharge véhicule électrique',
+        'Jardin méditerranéen',
+      ].map(name => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
+      additionalProperty: [
+        { '@type': 'PropertyValue', name: 'Terrain', value: 'Environ 2 000 m²' },
+        { '@type': 'PropertyValue', name: 'Classement', value: 'Meublé de Tourisme 5 étoiles par la Ville de Grimaud' },
+        { '@type': 'PropertyValue', name: 'Domaine', value: 'Domaine privé sécurisé de seulement 8 villas' },
+      ],
     },
     {
       '@context': 'https://schema.org',
@@ -932,7 +1045,10 @@ function StructuredData() {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Accueil', item: siteUrl },
         { '@type': 'ListItem', position: 2, name: 'Villa Les Palmiers', item: `${siteUrl}#villa` },
-        { '@type': 'ListItem', position: 3, name: 'Contact et réservation', item: `${siteUrl}#contact` },
+        { '@type': 'ListItem', position: 3, name: 'Galerie photos', item: `${siteUrl}#galerie` },
+        { '@type': 'ListItem', position: 4, name: 'Services Premium', item: `${siteUrl}#services` },
+        { '@type': 'ListItem', position: 5, name: 'Localisation', item: `${siteUrl}#localisation` },
+        { '@type': 'ListItem', position: 6, name: 'Contact et réservation', item: `${siteUrl}#contact` },
       ],
     },
     {
@@ -1080,6 +1196,7 @@ function ContactSection({ lang }: { lang: Lang }) {
             alt={t.hostPhotoAlt as string}
             className="aspect-[3/4] w-full object-cover"
             loading="lazy"
+            decoding="async"
           />
         </figure>
       </div>
@@ -1121,6 +1238,7 @@ function VillaPage() {
       <Navigation lang={lang} setLang={setLang} scrolled={scrolled} />
       <Hero lang={lang} />
       <TextSection section={sections[0]} index={0} lang={lang} />
+      <ClassificationSection lang={lang} />
       <ListBand lang={lang} />
       <TextSection section={sections[1]} index={1} lang={lang} />
       <TextSection section={sections[2]} index={2} lang={lang} />
